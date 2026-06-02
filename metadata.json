@@ -1,0 +1,6 @@
+{
+  "name": "Student Dashboard",
+  "description": "A high-fidelity next-gen education dashboard styled in a glowing Bento grid, featuring integrated Supabase courses and buttery-smooth micro-interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
